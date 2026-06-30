@@ -3,6 +3,7 @@ import Layout from "./components/layout/Layout"
 import HomePage from "./pages/HomePage"
 import Background from "./components/Background"
 import { ThemeProvider } from "./context/ThemeContext"
+import { Analytics } from "@vercel/analytics/react"
 
 function App() {
   return (
@@ -13,6 +14,7 @@ function App() {
           <Route path="/" element={<HomePage />} />
         </Routes>
       </Layout>
+      <Analytics />
     </ThemeProvider>
   )
 }
